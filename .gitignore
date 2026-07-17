@@ -1,0 +1,22 @@
+# Système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Dépendances / builds futurs
+node_modules/
+dist/
+build/
+
+# Variables sensibles
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
