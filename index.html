@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RecyClean Maroc est un prototype académique de plateforme numérique dédiée au recyclage, à la localisation des points de collecte et aux récompenses écoresponsables.">
+  <meta name="description"
+    content="RecyClean Maroc est un prototype académique de plateforme numérique dédiée au recyclage, à la localisation des points de collecte et aux récompenses écoresponsables.">
   <meta name="author" content="Chaimae El Widadi">
   <meta name="theme-color" content="#0c5b3c">
 
@@ -18,7 +20,7 @@
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="preconnect" href="https://tile.openstreetmap.org">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 
   <script type="application/ld+json">
   {
@@ -35,6 +37,7 @@
   }
   </script>
 </head>
+
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
@@ -45,7 +48,8 @@
         <span>RecyClean <strong>Maroc</strong></span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="nav-menu">
         <span></span><span></span><span></span>
       </button>
 
@@ -69,7 +73,8 @@
         <div class="hero-content reveal">
           <span class="eyebrow">Prototype académique • ENSA Khouribga</span>
           <h1>Recycler devient simple, utile et récompensé.</h1>
-          <p class="hero-text">RecyClean Maroc imagine une expérience numérique qui aide les citoyens à localiser les points de collecte, suivre leur contribution environnementale et gagner des RecyCoins.</p>
+          <p class="hero-text">RecyClean Maroc imagine une expérience numérique qui aide les citoyens à localiser les
+            points de collecte, suivre leur contribution environnementale et gagner des RecyCoins.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#points-collecte">Explorer la carte</a>
             <a class="button button-secondary" href="#prototype">Voir le prototype</a>
@@ -107,7 +112,8 @@
 
     <section class="trust-strip" aria-label="Principes du projet">
       <div class="container trust-grid">
-        <span>Économie circulaire</span><span>Innovation digitale</span><span>Engagement citoyen</span><span>Impact mesurable</span>
+        <span>Économie circulaire</span><span>Innovation digitale</span><span>Engagement citoyen</span><span>Impact
+          mesurable</span>
       </div>
     </section>
 
@@ -121,20 +127,28 @@
 
         <div class="steps-grid">
           <article class="step-card reveal">
-            <span class="step-number">01</span><div class="step-icon">👤</div>
-            <h3>Créer un profil</h3><p>L'utilisateur s'inscrit et accède à un espace personnel de suivi.</p>
+            <span class="step-number">01</span>
+            <div class="step-icon">👤</div>
+            <h3>Créer un profil</h3>
+            <p>L'utilisateur s'inscrit et accède à un espace personnel de suivi.</p>
           </article>
           <article class="step-card reveal">
-            <span class="step-number">02</span><div class="step-icon">📍</div>
-            <h3>Localiser un point</h3><p>La carte identifie les points de collecte disponibles dans plusieurs villes.</p>
+            <span class="step-number">02</span>
+            <div class="step-icon">📍</div>
+            <h3>Localiser un point</h3>
+            <p>La carte identifie les points de collecte disponibles dans plusieurs villes.</p>
           </article>
           <article class="step-card reveal">
-            <span class="step-number">03</span><div class="step-icon">♻️</div>
-            <h3>Déposer les déchets</h3><p>Le dépôt est enregistré selon le type et la quantité de matière recyclable.</p>
+            <span class="step-number">03</span>
+            <div class="step-icon">♻️</div>
+            <h3>Déposer les déchets</h3>
+            <p>Le dépôt est enregistré selon le type et la quantité de matière recyclable.</p>
           </article>
           <article class="step-card reveal">
-            <span class="step-number">04</span><div class="step-icon">🎁</div>
-            <h3>Gagner des RecyCoins</h3><p>Les points peuvent être convertis en avantages auprès de partenaires.</p>
+            <span class="step-number">04</span>
+            <div class="step-icon">🎁</div>
+            <h3>Gagner des RecyCoins</h3>
+            <p>Les points peuvent être convertis en avantages auprès de partenaires.</p>
           </article>
         </div>
       </div>
@@ -145,7 +159,8 @@
         <div class="map-copy reveal">
           <span class="eyebrow">Carte interactive</span>
           <h2>Des points de collecte plus faciles à trouver.</h2>
-          <p>Explorez des emplacements de démonstration à Casablanca, Khouribga, Rabat et Marrakech. Les données affichées servent uniquement à illustrer le fonctionnement du prototype.</p>
+          <p>Explorez des emplacements de démonstration à Casablanca, Khouribga, Rabat et Marrakech. Les données
+            affichées servent uniquement à illustrer le fonctionnement du prototype.</p>
           <div class="map-legend">
             <span><i class="dot dot-green"></i> Disponible</span>
             <span><i class="dot dot-orange"></i> Capacité limitée</span>
@@ -153,7 +168,8 @@
           <div class="notice"><strong>Information :</strong> les adresses et niveaux de remplissage sont simulés.</div>
         </div>
         <div class="map-card reveal">
-          <div id="collection-map" role="application" aria-label="Carte interactive des points de collecte RecyClean"></div>
+          <div id="collection-map" role="application" aria-label="Carte interactive des points de collecte RecyClean">
+          </div>
         </div>
       </div>
     </section>
@@ -166,10 +182,27 @@
           <p>Un système de récompenses imaginé pour encourager la régularité et créer une communauté engagée.</p>
         </div>
         <div class="reward-grid">
-          <article class="reward-card featured reveal"><span class="reward-label">Principe</span><div class="reward-icon">🪙</div><h3>RecyCoins</h3><p class="reward-value">1 kg = 10 RC</p><p>Un barème démonstratif qui transforme chaque dépôt en points.</p></article>
-          <article class="reward-card reveal"><div class="reward-icon">🛍️</div><h3>Bons d'achat</h3><p>Échanger ses points auprès de commerces et partenaires responsables.</p></article>
-          <article class="reward-card reveal"><div class="reward-icon">🎟️</div><h3>Avantages locaux</h3><p>Accéder à des réductions ou services négociés dans sa ville.</p></article>
-          <article class="reward-card reveal"><div class="reward-icon">🏆</div><h3>Défis collectifs</h3><p>Participer à des campagnes de quartier et débloquer des badges.</p></article>
+          <article class="reward-card featured reveal"><span class="reward-label">Principe</span>
+            <div class="reward-icon">🪙</div>
+            <h3>RecyCoins</h3>
+            <p class="reward-value">1 kg = 10 RC</p>
+            <p>Un barème démonstratif qui transforme chaque dépôt en points.</p>
+          </article>
+          <article class="reward-card reveal">
+            <div class="reward-icon">🛍️</div>
+            <h3>Bons d'achat</h3>
+            <p>Échanger ses points auprès de commerces et partenaires responsables.</p>
+          </article>
+          <article class="reward-card reveal">
+            <div class="reward-icon">🎟️</div>
+            <h3>Avantages locaux</h3>
+            <p>Accéder à des réductions ou services négociés dans sa ville.</p>
+          </article>
+          <article class="reward-card reveal">
+            <div class="reward-icon">🏆</div>
+            <h3>Défis collectifs</h3>
+            <p>Participer à des campagnes de quartier et débloquer des badges.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -177,17 +210,25 @@
     <section class="section impact-section" id="impact">
       <div class="container">
         <div class="impact-intro reveal">
-          <div><span class="eyebrow light">Impact potentiel estimé</span><h2>Mesurer pour mieux agir.</h2></div>
-          <p>Les chiffres ci-dessous sont des données illustratives utilisées pour présenter les indicateurs qu'une future plateforme pourrait suivre.</p>
+          <div><span class="eyebrow light">Impact potentiel estimé</span>
+            <h2>Mesurer pour mieux agir.</h2>
+          </div>
+          <p>Les chiffres ci-dessous sont des données illustratives utilisées pour présenter les indicateurs qu'une
+            future plateforme pourrait suivre.</p>
         </div>
         <div class="stats-grid">
-          <article class="stat-card reveal"><strong class="counter" data-target="250" data-suffix=" t">0</strong><span>déchets recyclés / mois</span></article>
-          <article class="stat-card reveal"><strong class="counter" data-target="10000" data-suffix="+">0</strong><span>utilisateurs engagés</span></article>
-          <article class="stat-card reveal"><strong class="counter" data-target="500" data-suffix="+">0</strong><span>emplois potentiels</span></article>
-          <article class="stat-card reveal"><strong class="counter" data-target="4" data-suffix=" villes">0</strong><span>couvertes dans la démo</span></article>
+          <article class="stat-card reveal"><strong class="counter" data-target="250"
+              data-suffix=" t">0</strong><span>déchets recyclés / mois</span></article>
+          <article class="stat-card reveal"><strong class="counter" data-target="10000"
+              data-suffix="+">0</strong><span>utilisateurs engagés</span></article>
+          <article class="stat-card reveal"><strong class="counter" data-target="500"
+              data-suffix="+">0</strong><span>emplois potentiels</span></article>
+          <article class="stat-card reveal"><strong class="counter" data-target="4"
+              data-suffix=" villes">0</strong><span>couvertes dans la démo</span></article>
         </div>
         <div class="sdg-row reveal">
-          <span>ODD 11 — Villes durables</span><span>ODD 12 — Consommation responsable</span><span>ODD 13 — Action climatique</span>
+          <span>ODD 11 — Villes durables</span><span>ODD 12 — Consommation responsable</span><span>ODD 13 — Action
+            climatique</span>
         </div>
       </div>
     </section>
@@ -197,32 +238,45 @@
         <div class="dashboard-demo reveal">
           <div class="dashboard-top">
             <div class="user-avatar">CE</div>
-            <div><small>Bonjour,</small><h3>Chaimae El Widadi</h3></div>
+            <div><small>Bonjour,</small>
+              <h3>Chaimae El Widadi</h3>
+            </div>
             <div class="coins-pill">2 450 RC</div>
           </div>
           <div class="dashboard-grid">
             <article><span>Déchets recyclés</span><strong>147 kg</strong><small>+12 kg cette semaine</small></article>
-            <article><span>CO₂ potentiellement évité</span><strong>294 kg</strong><small>Indicateur simulé</small></article>
+            <article><span>CO₂ potentiellement évité</span><strong>294 kg</strong><small>Indicateur simulé</small>
+            </article>
             <article><span>Défis terminés</span><strong>8 / 12</strong><small>Niveau Exploratrice</small></article>
           </div>
           <div class="activity-panel">
-            <div class="activity-title"><h4>Activité récente</h4><span>Simulation</span></div>
-            <div class="activity-row"><span class="activity-symbol">♳</span><div><strong>Dépôt plastique</strong><small>12 décembre 2025</small></div><b>+80 RC</b></div>
-            <div class="activity-row"><span class="activity-symbol">▤</span><div><strong>Dépôt carton</strong><small>10 décembre 2025</small></div><b>+60 RC</b></div>
-            <div class="activity-row"><span class="activity-symbol">◇</span><div><strong>Dépôt verre</strong><small>8 décembre 2025</small></div><b>+50 RC</b></div>
+            <div class="activity-title">
+              <h4>Activité récente</h4><span>Simulation</span>
+            </div>
+            <div class="activity-row"><span class="activity-symbol">♳</span>
+              <div><strong>Dépôt plastique</strong><small>12 décembre 2025</small></div><b>+80 RC</b>
+            </div>
+            <div class="activity-row"><span class="activity-symbol">▤</span>
+              <div><strong>Dépôt carton</strong><small>10 décembre 2025</small></div><b>+60 RC</b>
+            </div>
+            <div class="activity-row"><span class="activity-symbol">◇</span>
+              <div><strong>Dépôt verre</strong><small>8 décembre 2025</small></div><b>+50 RC</b>
+            </div>
           </div>
         </div>
         <div class="prototype-copy reveal">
           <span class="eyebrow">Espace utilisateur</span>
           <h2>Un tableau de bord orienté décision et engagement.</h2>
-          <p>Cette interface front-end illustre comment un utilisateur pourrait consulter son solde, son historique et ses indicateurs environnementaux.</p>
+          <p>Cette interface front-end illustre comment un utilisateur pourrait consulter son solde, son historique et
+            ses indicateurs environnementaux.</p>
           <ul class="check-list">
             <li>Suivi des quantités recyclées</li>
             <li>Historique des opérations</li>
             <li>Progression et défis</li>
             <li>Visualisation des RecyCoins</li>
           </ul>
-          <p class="prototype-note">Le prototype actuel ne contient ni authentification ni base de données. Ces évolutions sont prévues dans la feuille de route.</p>
+          <p class="prototype-note">Le prototype actuel ne contient ni authentification ni base de données. Ces
+            évolutions sont prévues dans la feuille de route.</p>
         </div>
       </div>
     </section>
@@ -232,14 +286,22 @@
         <div class="about-copy reveal">
           <span class="eyebrow">À propos du projet</span>
           <h2>Un concept à la croisée du numérique et de l'environnement.</h2>
-          <p>RecyClean Maroc est un concept de plateforme digitale développé dans le cadre d'un projet académique à l'École Nationale des Sciences Appliquées de Khouribga.</p>
-          <p>L'objectif est d'explorer comment un système d'information peut faciliter la collecte, valoriser les données environnementales et améliorer l'expérience citoyenne.</p>
+          <p>RecyClean Maroc est un concept de plateforme digitale développé dans le cadre d'un projet académique à
+            l'École Nationale des Sciences Appliquées de Khouribga.</p>
+          <p>L'objectif est d'explorer comment un système d'information peut faciliter la collecte, valoriser les
+            données environnementales et améliorer l'expérience citoyenne.</p>
         </div>
         <div class="team-panel reveal">
           <h3>Équipe du projet</h3>
-          <article><span>AG</span><div><strong>Aya El Ghait</strong><small>Stratégie et développement durable</small></div></article>
-          <article><span>CE</span><div><strong>Chaimae El Widadi</strong><small>Conception et développement web</small></div></article>
-          <article><span>IS</span><div><strong>Imane Sbai</strong><small>Organisation et gestion opérationnelle</small></div></article>
+          <article><span>AG</span>
+            <div><strong>Aya El Ghait</strong><small>Stratégie et développement durable</small></div>
+          </article>
+          <article><span>CE</span>
+            <div><strong>Chaimae El Widadi</strong><small>Conception et développement web</small></div>
+          </article>
+          <article><span>IS</span>
+            <div><strong>Imane Sbai</strong><small>Organisation et gestion opérationnelle</small></div>
+          </article>
         </div>
       </div>
     </section>
@@ -249,18 +311,31 @@
         <div class="contact-copy reveal">
           <span class="eyebrow light">Parlons du projet</span>
           <h2>Une question, une idée ou une opportunité de collaboration ?</h2>
-          <p>Utilisez le formulaire de démonstration. Aucun message n'est envoyé vers un serveur dans cette version statique.</p>
+          <p>Utilisez le formulaire de démonstration. Aucun message n'est envoyé vers un serveur dans cette version
+            statique.</p>
           <a href="mailto:chaimaeelwidadi@gmail.com">chaimaeelwidadi@gmail.com</a>
         </div>
 
         <form class="contact-form reveal" id="contact-form" novalidate>
           <div class="form-row">
-            <div class="form-field"><label for="name">Nom complet</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2"><small class="error-message"></small></div>
-            <div class="form-field"><label for="email">Adresse email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="error-message"></small></div>
+            <div class="form-field"><label for="name">Nom complet</label><input id="name" name="name" type="text"
+                autocomplete="name" required minlength="2"><small class="error-message"></small></div>
+            <div class="form-field"><label for="email">Adresse email</label><input id="email" name="email" type="email"
+                autocomplete="email" required><small class="error-message"></small></div>
           </div>
-          <div class="form-field"><label for="request-type">Type de demande</label><select id="request-type" name="request-type" required><option value="">Sélectionnez une option</option><option>Information sur le projet</option><option>Collaboration académique</option><option>Partenariat potentiel</option><option>Retour sur le prototype</option></select><small class="error-message"></small></div>
-          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Décrivez votre demande en quelques lignes..."></textarea><small class="error-message"></small></div>
-          <label class="consent"><input type="checkbox" id="consent" required><span>Je comprends qu'il s'agit d'un formulaire de démonstration et qu'aucune donnée n'est transmise.</span></label>
+          <div class="form-field"><label for="request-type">Type de demande</label><select id="request-type"
+              name="request-type" required>
+              <option value="">Sélectionnez une option</option>
+              <option>Information sur le projet</option>
+              <option>Collaboration académique</option>
+              <option>Partenariat potentiel</option>
+              <option>Retour sur le prototype</option>
+            </select><small class="error-message"></small></div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5"
+              required minlength="10" placeholder="Décrivez votre demande en quelques lignes..."></textarea><small
+              class="error-message"></small></div>
+          <label class="consent"><input type="checkbox" id="consent" required><span>Je comprends qu'il s'agit d'un
+              formulaire de démonstration et qu'aucune donnée n'est transmise.</span></label>
           <button class="button button-dark" type="submit">Valider la démonstration</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -270,15 +345,28 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div><a class="brand footer-brand" href="#top"><img src="assets/icons/logo.svg" alt="" width="40" height="40"><span>RecyClean <strong>Maroc</strong></span></a><p>Prototype académique d'une plateforme numérique de recyclage.</p></div>
-      <div><h3>Navigation</h3><a href="#fonctionnement">Fonctionnement</a><a href="#points-collecte">Carte</a><a href="#prototype">Prototype</a></div>
-      <div><h3>Projet</h3><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="README.md">Documentation</a></div>
+      <div><a class="brand footer-brand" href="#top"><img src="assets/icons/logo.svg" alt="" width="40"
+            height="40"><span>RecyClean <strong>Maroc</strong></span></a>
+        <p>Prototype académique d'une plateforme numérique de recyclage.</p>
+      </div>
+      <div>
+        <h3>Navigation</h3><a href="#fonctionnement">Fonctionnement</a><a href="#points-collecte">Carte</a><a
+          href="#prototype">Prototype</a>
+      </div>
+      <div>
+        <h3>Projet</h3><a href="#apropos">À propos</a><a href="#contact">Contact</a><a
+          href="README.md">Documentation</a>
+      </div>
     </div>
-    <div class="container footer-bottom"><span>© <span id="current-year"></span> RecyClean Maroc.</span><span>Conçu et développé par Chaimae El Widadi.</span></div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> RecyClean Maroc.</span><span>Conçu et
+        développé par Chaimae El Widadi.</span></div>
   </footer>
 
-  <noscript><div class="noscript">JavaScript est nécessaire pour afficher la carte interactive et certaines animations.</div></noscript>
+  <noscript>
+    <div class="noscript">JavaScript est nécessaire pour afficher la carte interactive et certaines animations.</div>
+  </noscript>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="js/script.js" defer></script>
+  <script src="assets/js/app.js"></script>
 </body>
+
 </html>
